@@ -1,0 +1,1088 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ZYMERAL</title>
+
+<meta name="description" content="ZYMERAL sistema digital para la compra y reserva de casilleros escolares.">
+
+<meta name="keywords" content="casilleros, lockers escolares, ZYMERAL">
+
+<meta name="author" content="ZYMERAL">
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<nav class="navbar">
+
+
+<div class="logo">
+
+    <img src="logo.png.jpeg" alt="ZYMERAL">
+
+</div>
+
+
+
+<ul>
+
+<li><a href="#inicio">Inicio</a></li>
+
+<li><a href="#casilleros">Casilleros</a></li>
+
+<li><a href="#beneficios">Beneficios</a></li>
+
+<li><a href="#faq">Preguntas</a></li>
+
+<li><a href="#contacto">Contacto</a></li>
+
+</ul>
+
+
+
+<div class="botones">
+
+<button class="login">
+Iniciar Sesión
+</button>
+
+
+<button class="registro">
+Registrarse
+</button>
+
+
+</div>
+
+
+</nav>
+
+</header>
+
+
+
+
+<section id="inicio" class="hero">
+
+
+<div class="hero-texto">
+
+
+<h1>
+
+    Compra o reserva tu
+
+    <span>casillero escolar</span>
+
+    de forma rápida y segura
+
+</h1>
+
+
+
+<p>
+
+    Elige el casillero que necesitas y realiza
+    tu compra o reserva en línea sin filas
+    ni trámites presenciales.
+
+</p>
+
+
+
+<div class="hero-botones">
+
+
+<button id="reservarAhora">
+
+Reservar Casillero
+
+</button>
+
+
+<button>
+
+Conocer Más
+
+</button>
+
+
+</div>
+
+
+</div>
+
+
+
+<div class="hero-imagen">
+
+<img src="vecteezy_colorful-travel-lockers-in-public-corridor_52667138.jpg" alt="Lockers">
+
+</div>
+
+
+</section>
+
+
+
+
+
+<section class="estadisticas">
+
+
+<div class="card">
+
+<h2>
+1000+
+</h2>
+
+<p>
+Casilleros
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h2>
+2
+</h2>
+
+<p>
+Áreas
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h2>
+100%
+</h2>
+
+<p>
+Seguridad
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h2>
+24/7
+</h2>
+
+<p>
+Disponibilidad
+</p>
+
+</div>
+
+
+</section>
+
+
+
+
+
+<section id="beneficios">
+
+
+<h2 class="titulo">
+¿Por qué elegirnos?
+</h2>
+
+
+
+<div class="beneficios-grid">
+
+
+
+<div class="beneficio">
+
+<i class="fa-solid fa-lock"></i>
+
+<h3>
+Seguridad
+</h3>
+
+<p>
+Tus pertenencias siempre protegidas.
+</p>
+
+</div>
+
+
+
+<div class="beneficio">
+
+<i class="fa-solid fa-mobile-screen"></i>
+
+<h3>
+Fácil de usar
+</h3>
+
+<p>
+Reserva desde cualquier dispositivo.
+</p>
+
+</div>
+
+
+
+
+<div class="beneficio">
+
+<i class="fa-solid fa-shield-halved"></i>
+
+<h3>
+Confianza
+</h3>
+
+<p>
+Sistema diseñado para estudiantes.
+</p>
+
+</div>
+
+
+
+
+<div class="beneficio">
+
+<i class="fa-solid fa-clock"></i>
+
+<h3>
+Rapidez
+</h3>
+
+<p>
+Reserva en pocos segundos.
+</p>
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+<!-- CASILLEROS -->
+
+
+<section id="casilleros">
+
+
+<h2 class="titulo">
+
+Selecciona un Casillero
+
+</h2>
+
+
+
+
+<div class="selector-area">
+
+
+<button class="area activa" id="musica">
+
+Área de Música
+
+</button>
+
+
+<button class="area" id="tecnicas">
+
+Área de Técnicas
+
+</button>
+
+
+</div>
+
+
+
+
+<div class="leyenda">
+
+
+<div>
+
+<span class="verde"></span>
+
+Disponible
+
+</div>
+
+
+
+<div>
+
+<span class="naranja"></span>
+
+Reservado
+
+</div>
+
+
+
+<div>
+
+<span class="gris"></span>
+
+Ocupado
+
+</div>
+
+
+</div>
+
+
+
+
+
+<div class="navegacion-lockers">
+
+</div>
+
+
+
+
+
+<div class="contenedor-lockers">
+
+
+
+<div class="mapa-lockers" id="mapaLockers">
+
+
+</div>
+
+
+
+
+<div class="panel">
+
+
+<h3>
+Información
+</h3>
+
+
+
+<div id="informacionLocker">
+
+Seleccione un casillero.
+
+</div>
+
+
+
+
+<button id="confirmar">
+
+Confirmar Selección
+
+</button>
+<button id="comprarLocker">
+
+Comprar Casillero
+
+</button>
+
+
+
+</div>
+
+
+</div>
+
+
+
+</section>
+<!-- =======================
+        PREGUNTAS FRECUENTES
+======================== -->
+
+<section id="faq" class="faq">
+
+
+<h2 class="titulo">
+Preguntas Frecuentes
+</h2>
+
+
+
+<div class="faq-contenedor">
+
+
+
+<div class="pregunta">
+
+    <button class="faq-btn">
+
+        ¿Cómo puedo comprar un casillero?
+
+        <i class="fa-solid fa-chevron-down"></i>
+
+    </button>
+
+    <div class="respuesta">
+
+        Selecciona un casillero disponible, elige la opción de compra,
+        completa tus datos y realiza el pago para finalizar el proceso.
+
+    </div>
+
+</div>
+
+
+<div class="pregunta">
+
+    <button class="faq-btn">
+
+        ¿Cómo puedo reservar un casillero?
+
+        <i class="fa-solid fa-chevron-down"></i>
+
+    </button>
+
+    <div class="respuesta">
+
+        Selecciona el área y el casillero que deseas reservar.
+        La reserva tendrá una duración limitada para que puedas
+        completar el proceso correspondiente.
+
+    </div>
+
+</div>
+
+
+<div class="pregunta">
+
+    <button class="faq-btn">
+
+        ¿Tengo que hacer el trámite presencialmente?
+
+        <i class="fa-solid fa-chevron-down"></i>
+
+    </button>
+
+    <div class="respuesta">
+
+        No. Zymeral permite realizar el proceso de compra o reserva
+        de manera digital, evitando filas y trámites presenciales
+        innecesarios.
+
+    </div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+
+
+
+<!-- =======================
+        CONTACTO
+======================== -->
+
+
+<section id="contacto" class="contacto">
+
+
+<h2 class="titulo">
+
+Contáctanos
+
+</h2>
+
+
+
+
+<div class="contacto-grid">
+
+
+
+<div class="info-contacto">
+
+
+<h3>
+
+ZYMERAL
+
+</h3>
+
+
+
+<p>
+
+    Plataforma digital para comprar o reservar
+    casilleros escolares de forma rápida,
+    sencilla y sin realizar trámites presenciales.
+
+</p>
+
+
+
+<p>
+📍 Costa Rica
+</p>
+
+
+
+<p>
+📧 zymeraal@gmail.com
+</p>
+
+
+
+<p>
+☎ +506 8080-8080
+</p>
+
+
+
+</div>
+
+
+
+
+
+<form class="formulario">
+
+
+<input 
+type="text"
+placeholder="Nombre"
+required>
+
+
+
+<input
+type="email"
+placeholder="Correo"
+required>
+
+
+
+<textarea
+placeholder="Escribe tu mensaje..."
+rows="6"></textarea>
+
+
+
+
+<button>
+
+Enviar
+
+</button>
+
+
+
+</form>
+
+
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+<!-- =======================
+        FOOTER
+======================== -->
+
+<footer>
+
+
+
+<div class="footer-contenedor">
+
+
+
+<div>
+
+
+<h2>
+
+ZYMERAL
+
+</h2>
+
+
+
+<p>
+
+Compra y reserva casilleros escolares de forma rápida,
+organizada y sin trámites presenciales.
+
+</p>
+
+
+
+</div>
+
+
+
+
+
+
+<div>
+
+
+<h3>
+Enlaces
+</h3>
+
+
+
+<a href="#inicio">
+Inicio
+</a>
+
+
+<a href="#casilleros">
+Casilleros
+</a>
+
+
+<a href="#beneficios">
+Beneficios
+</a>
+
+
+<a href="#faq">
+Preguntas
+</a>
+
+
+
+</div>
+
+
+
+
+
+
+<div>
+
+
+<h3>
+Redes Sociales
+</h3>
+
+
+
+<div class="redes">
+
+
+<i class="fab fa-facebook"></i>
+
+
+
+
+<i class="fab fa-whatsapp"></i>
+
+
+
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+</div>
+
+
+
+<hr>
+
+
+
+<p class="copyright">
+
+© 2026 ZYMERAL - Todos los derechos reservados.
+
+</p>
+
+
+
+</footer>
+
+
+
+
+
+
+<!-- =======================
+        LOGIN
+======================== -->
+
+
+<div class="modal" id="loginModal">
+
+
+<div class="modal-contenido">
+
+
+<span class="cerrar">
+
+&times;
+
+</span>
+
+
+
+<h2>
+Iniciar Sesión
+</h2>
+
+
+
+<input 
+type="email"
+placeholder="Correo">
+
+
+
+<input
+type="password"
+placeholder="Contraseña">
+
+
+
+<button>
+
+Entrar
+
+</button>
+
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+<!-- =======================
+        REGISTRO
+======================== -->
+
+
+<div class="modal" id="registroModal">
+
+
+<div class="modal-contenido">
+
+
+<span class="cerrar">
+
+&times;
+
+</span>
+
+
+
+<h2>
+
+Crear Cuenta
+
+</h2>
+
+
+
+<input
+type="text"
+placeholder="Nombre completo">
+
+
+
+<input
+type="email"
+placeholder="Correo">
+
+
+
+<input
+type="password"
+placeholder="Contraseña">
+
+
+
+<button>
+
+Registrarse
+
+</button>
+
+
+
+</div>
+
+
+</div>
+
+<!-- =======================
+        COMPRA
+======================== -->
+
+<div class="modal" id="compraModal">
+
+    <div class="modal-contenido compra-contenido">
+
+        <span class="cerrarCompra">
+            &times;
+        </span>
+
+        <h2>
+            Comprar Casillero
+        </h2>
+
+        <div class="compra-info">
+
+            <p id="lockerCompra">
+                Casillero seleccionado:
+            </p>
+
+            <p id="precioLocker">
+                Precio: ₡20 000
+            </p>
+
+        </div>
+
+
+        <div class="tipo-cliente">
+
+            <p>Selecciona tu tipo de cliente:</p>
+
+            <div class="opciones-cliente">
+
+                <button type="button" id="clienteNuevo">
+
+                    <i class="fa-solid fa-user-plus"></i>
+
+                    <strong>Cliente nuevo</strong>
+
+                    <small>₡20 000</small>
+
+                </button>
+
+
+                <button type="button" id="clienteAntiguo">
+
+                    <i class="fa-solid fa-user-check"></i>
+
+                    <strong>Cliente antiguo</strong>
+
+                    <small>₡15 000</small>
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+       <div class="datos-compra">
+
+    <input
+        id="nombreCompra"
+        type="text"
+        placeholder="Nombre completo"
+    >
+
+    <input
+        id="correoCompra"
+        type="email"
+        placeholder="Correo"
+    >
+
+</div>
+
+
+<div class="pago-demo">
+
+    <h3>Método de pago</h3>
+
+    <div class="metodos-pago">
+
+        <button
+            type="button"
+            class="metodo-pago activo"
+            data-metodo="tarjeta"
+        >
+
+            <i class="fa-solid fa-credit-card"></i>
+
+            Tarjeta
+
+        </button>
+
+
+        <button
+            type="button"
+            class="metodo-pago"
+            data-metodo="transferencia"
+        >
+
+            <i class="fa-solid fa-building-columns"></i>
+
+            Transferencia
+
+        </button>
+
+    </div>
+
+</div>
+
+        <div id="pagoTarjeta">
+
+            <input
+                type="text"
+                placeholder="Número de tarjeta"
+            >
+
+            <div class="fila-pago">
+
+                <input
+                    type="text"
+                    placeholder="MM/AA"
+                >
+
+                <input
+                    type="text"
+                    placeholder="CVV"
+                >
+
+            </div>
+
+            <input
+                type="text"
+                placeholder="Nombre del titular"
+            >
+
+        </div>
+
+
+        <div
+            id="pagoTransferencia"
+            style="display:none;"
+        >
+
+            <p>
+                Realiza la transferencia utilizando los datos
+                proporcionados para completar tu compra.
+            </p>
+
+            <input
+                type="text"
+                placeholder="Número de comprobante"
+            >
+
+        </div>
+
+
+        <button id="finalizarCompra">
+
+            Finalizar Compra
+
+        </button>
+
+    </div>
+
+</div>
+<!-- =========================
+     MENSAJE DE ÉXITO
+========================= -->
+
+<div class="mensaje-exito" id="mensajeExito">
+
+    <div class="exito-contenido">
+
+        <button class="cerrar-exito" id="cerrarExito">
+            ×
+        </button>
+
+        <div class="icono-exito">
+            ✓
+        </div>
+
+        <h2 id="tituloExito">
+            ¡Compra realizada!
+        </h2>
+
+        <p id="textoExito">
+            Tu casillero fue asignado correctamente.
+        </p>
+
+        <button id="aceptarExito">
+            ¡Perfecto!
+        </button>
+
+    </div>
+
+</div>
+<script src="script.js"></script>
+
+
+
+</body>
+
+</html>
